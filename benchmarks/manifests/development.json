@@ -1,0 +1,15 @@
+{
+  "paths": [
+    "aapm/train/L096/full_3mm/L096_FD_3_1.CT.0004.0165.2015.12.23.16.35.57.901651.360767416.IMA",
+    "aapm/train/L109/full_3mm/L109_FD_3_1.CT.0002.0064.2015.12.23.17.55.27.645473.125782676.IMA",
+    "aapm/train/L143/full_3mm/L143_FD_3_1.CT.0001.0117.2015.12.22.20.18.48.229014.358551659.IMA",
+    "aapm/train/L192/full_3mm/L192_FD_3_1.CT.0001.0120.2015.12.22.20.16.16.652858.358479093.IMA",
+    "aapm/train/L286/full_3mm/L286_FD_3_1.CT.0002.0105.2015.12.22.18.22.49.651226.358223482.IMA",
+    "aapm/train/L291/full_3mm/L291_FD_3_1.CT.0005.0172.2015.12.23.17.48.23.868235.127717089.IMA",
+    "aapm/train/L310/full_3mm/L310_FD_3_1.CT.0002.0107.2015.12.22.18.06.56.417912.358120638.IMA",
+    "aapm/train/L333/full_3mm/L333_FD_3_1.CT.0001.0122.2015.12.22.20.18.05.702762.358512239.IMA"
+  ],
+  "n": 8,
+  "normalization": "raw DICOM: pixels >2500 set to 0, then divide by 2500",
+  "measurement_noise": "none; y = A x0, as executable baseline"
+}

@@ -1,0 +1,12 @@
+name: brtd
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.13
+  - pytorch=2.10=cuda*
+  - torchvision=0.26
+  - carterbox-torch-radon=3.0.0=py313hf941d02_9
+  - cuda-version=12.9
+  - pip
+  - pip:
+      - -r requirements.txt

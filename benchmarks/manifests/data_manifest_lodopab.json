@@ -1,0 +1,2580 @@
+{
+  "rows": [
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p730",
+      "index": 0,
+      "seed": 20460907,
+      "path": "data/prepared/lidc_retrospective/test_0000.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p724",
+      "index": 1,
+      "seed": 20460908,
+      "path": "data/prepared/lidc_retrospective/test_0001.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p738",
+      "index": 2,
+      "seed": 20460909,
+      "path": "data/prepared/lidc_retrospective/test_0002.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p736",
+      "index": 3,
+      "seed": 20460910,
+      "path": "data/prepared/lidc_retrospective/test_0003.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p692",
+      "index": 4,
+      "seed": 20460911,
+      "path": "data/prepared/lidc_retrospective/test_0004.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p716",
+      "index": 5,
+      "seed": 20460912,
+      "path": "data/prepared/lidc_retrospective/test_0005.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p692",
+      "index": 6,
+      "seed": 20460913,
+      "path": "data/prepared/lidc_retrospective/test_0006.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p709",
+      "index": 7,
+      "seed": 20460914,
+      "path": "data/prepared/lidc_retrospective/test_0007.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 8,
+      "seed": 20460915,
+      "path": "data/prepared/lidc_retrospective/test_0008.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p717",
+      "index": 9,
+      "seed": 20460916,
+      "path": "data/prepared/lidc_retrospective/test_0009.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p720",
+      "index": 10,
+      "seed": 20460917,
+      "path": "data/prepared/lidc_retrospective/test_0010.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p737",
+      "index": 11,
+      "seed": 20460918,
+      "path": "data/prepared/lidc_retrospective/test_0011.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p745",
+      "index": 12,
+      "seed": 20460919,
+      "path": "data/prepared/lidc_retrospective/test_0012.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 13,
+      "seed": 20460920,
+      "path": "data/prepared/lidc_retrospective/test_0013.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p703",
+      "index": 14,
+      "seed": 20460921,
+      "path": "data/prepared/lidc_retrospective/test_0014.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p739",
+      "index": 15,
+      "seed": 20460922,
+      "path": "data/prepared/lidc_retrospective/test_0015.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p719",
+      "index": 16,
+      "seed": 20460923,
+      "path": "data/prepared/lidc_retrospective/test_0016.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p741",
+      "index": 17,
+      "seed": 20460924,
+      "path": "data/prepared/lidc_retrospective/test_0017.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p694",
+      "index": 18,
+      "seed": 20460925,
+      "path": "data/prepared/lidc_retrospective/test_0018.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p717",
+      "index": 19,
+      "seed": 20460926,
+      "path": "data/prepared/lidc_retrospective/test_0019.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p726",
+      "index": 20,
+      "seed": 20460927,
+      "path": "data/prepared/lidc_retrospective/test_0020.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p698",
+      "index": 21,
+      "seed": 20460928,
+      "path": "data/prepared/lidc_retrospective/test_0021.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p701",
+      "index": 22,
+      "seed": 20460929,
+      "path": "data/prepared/lidc_retrospective/test_0022.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p723",
+      "index": 23,
+      "seed": 20460930,
+      "path": "data/prepared/lidc_retrospective/test_0023.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p730",
+      "index": 24,
+      "seed": 20460931,
+      "path": "data/prepared/lidc_retrospective/test_0024.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p728",
+      "index": 25,
+      "seed": 20460932,
+      "path": "data/prepared/lidc_retrospective/test_0025.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p701",
+      "index": 26,
+      "seed": 20460933,
+      "path": "data/prepared/lidc_retrospective/test_0026.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p714",
+      "index": 27,
+      "seed": 20460934,
+      "path": "data/prepared/lidc_retrospective/test_0027.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p692",
+      "index": 28,
+      "seed": 20460935,
+      "path": "data/prepared/lidc_retrospective/test_0028.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 29,
+      "seed": 20460936,
+      "path": "data/prepared/lidc_retrospective/test_0029.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p700",
+      "index": 30,
+      "seed": 20460937,
+      "path": "data/prepared/lidc_retrospective/test_0030.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p723",
+      "index": 31,
+      "seed": 20460938,
+      "path": "data/prepared/lidc_retrospective/test_0031.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 32,
+      "seed": 20460939,
+      "path": "data/prepared/lidc_retrospective/test_0032.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p699",
+      "index": 33,
+      "seed": 20460940,
+      "path": "data/prepared/lidc_retrospective/test_0033.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p744",
+      "index": 34,
+      "seed": 20460941,
+      "path": "data/prepared/lidc_retrospective/test_0034.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p703",
+      "index": 35,
+      "seed": 20460942,
+      "path": "data/prepared/lidc_retrospective/test_0035.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p694",
+      "index": 36,
+      "seed": 20460943,
+      "path": "data/prepared/lidc_retrospective/test_0036.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p723",
+      "index": 37,
+      "seed": 20460944,
+      "path": "data/prepared/lidc_retrospective/test_0037.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p751",
+      "index": 38,
+      "seed": 20460945,
+      "path": "data/prepared/lidc_retrospective/test_0038.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p698",
+      "index": 39,
+      "seed": 20460946,
+      "path": "data/prepared/lidc_retrospective/test_0039.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p694",
+      "index": 40,
+      "seed": 20460947,
+      "path": "data/prepared/lidc_retrospective/test_0040.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p725",
+      "index": 41,
+      "seed": 20460948,
+      "path": "data/prepared/lidc_retrospective/test_0041.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p726",
+      "index": 42,
+      "seed": 20460949,
+      "path": "data/prepared/lidc_retrospective/test_0042.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p732",
+      "index": 43,
+      "seed": 20460950,
+      "path": "data/prepared/lidc_retrospective/test_0043.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p741",
+      "index": 44,
+      "seed": 20460951,
+      "path": "data/prepared/lidc_retrospective/test_0044.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p695",
+      "index": 45,
+      "seed": 20460952,
+      "path": "data/prepared/lidc_retrospective/test_0045.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p719",
+      "index": 46,
+      "seed": 20460953,
+      "path": "data/prepared/lidc_retrospective/test_0046.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p692",
+      "index": 47,
+      "seed": 20460954,
+      "path": "data/prepared/lidc_retrospective/test_0047.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p703",
+      "index": 48,
+      "seed": 20460955,
+      "path": "data/prepared/lidc_retrospective/test_0048.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p703",
+      "index": 49,
+      "seed": 20460956,
+      "path": "data/prepared/lidc_retrospective/test_0049.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p728",
+      "index": 50,
+      "seed": 20460957,
+      "path": "data/prepared/lidc_retrospective/test_0050.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p705",
+      "index": 51,
+      "seed": 20460958,
+      "path": "data/prepared/lidc_retrospective/test_0051.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p694",
+      "index": 52,
+      "seed": 20460959,
+      "path": "data/prepared/lidc_retrospective/test_0052.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p720",
+      "index": 53,
+      "seed": 20460960,
+      "path": "data/prepared/lidc_retrospective/test_0053.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p700",
+      "index": 54,
+      "seed": 20460961,
+      "path": "data/prepared/lidc_retrospective/test_0054.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p695",
+      "index": 55,
+      "seed": 20460962,
+      "path": "data/prepared/lidc_retrospective/test_0055.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p703",
+      "index": 56,
+      "seed": 20460963,
+      "path": "data/prepared/lidc_retrospective/test_0056.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p724",
+      "index": 57,
+      "seed": 20460964,
+      "path": "data/prepared/lidc_retrospective/test_0057.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p731",
+      "index": 58,
+      "seed": 20460965,
+      "path": "data/prepared/lidc_retrospective/test_0058.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p716",
+      "index": 59,
+      "seed": 20460966,
+      "path": "data/prepared/lidc_retrospective/test_0059.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p725",
+      "index": 60,
+      "seed": 20460967,
+      "path": "data/prepared/lidc_retrospective/test_0060.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p721",
+      "index": 61,
+      "seed": 20460968,
+      "path": "data/prepared/lidc_retrospective/test_0061.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p728",
+      "index": 62,
+      "seed": 20460969,
+      "path": "data/prepared/lidc_retrospective/test_0062.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p718",
+      "index": 63,
+      "seed": 20460970,
+      "path": "data/prepared/lidc_retrospective/test_0063.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p706",
+      "index": 64,
+      "seed": 20460971,
+      "path": "data/prepared/lidc_retrospective/test_0064.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p740",
+      "index": 65,
+      "seed": 20460972,
+      "path": "data/prepared/lidc_retrospective/test_0065.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p710",
+      "index": 66,
+      "seed": 20460973,
+      "path": "data/prepared/lidc_retrospective/test_0066.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p698",
+      "index": 67,
+      "seed": 20460974,
+      "path": "data/prepared/lidc_retrospective/test_0067.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p693",
+      "index": 68,
+      "seed": 20460975,
+      "path": "data/prepared/lidc_retrospective/test_0068.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p726",
+      "index": 69,
+      "seed": 20460976,
+      "path": "data/prepared/lidc_retrospective/test_0069.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p706",
+      "index": 70,
+      "seed": 20460977,
+      "path": "data/prepared/lidc_retrospective/test_0070.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p727",
+      "index": 71,
+      "seed": 20460978,
+      "path": "data/prepared/lidc_retrospective/test_0071.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p741",
+      "index": 72,
+      "seed": 20460979,
+      "path": "data/prepared/lidc_retrospective/test_0072.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p735",
+      "index": 73,
+      "seed": 20460980,
+      "path": "data/prepared/lidc_retrospective/test_0073.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p699",
+      "index": 74,
+      "seed": 20460981,
+      "path": "data/prepared/lidc_retrospective/test_0074.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p748",
+      "index": 75,
+      "seed": 20460982,
+      "path": "data/prepared/lidc_retrospective/test_0075.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p726",
+      "index": 76,
+      "seed": 20460983,
+      "path": "data/prepared/lidc_retrospective/test_0076.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p726",
+      "index": 77,
+      "seed": 20460984,
+      "path": "data/prepared/lidc_retrospective/test_0077.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p724",
+      "index": 78,
+      "seed": 20460985,
+      "path": "data/prepared/lidc_retrospective/test_0078.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p738",
+      "index": 79,
+      "seed": 20460986,
+      "path": "data/prepared/lidc_retrospective/test_0079.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p698",
+      "index": 80,
+      "seed": 20460987,
+      "path": "data/prepared/lidc_retrospective/test_0080.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p709",
+      "index": 81,
+      "seed": 20460988,
+      "path": "data/prepared/lidc_retrospective/test_0081.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p698",
+      "index": 82,
+      "seed": 20460989,
+      "path": "data/prepared/lidc_retrospective/test_0082.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p737",
+      "index": 83,
+      "seed": 20460990,
+      "path": "data/prepared/lidc_retrospective/test_0083.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p697",
+      "index": 84,
+      "seed": 20460991,
+      "path": "data/prepared/lidc_retrospective/test_0084.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p744",
+      "index": 85,
+      "seed": 20460992,
+      "path": "data/prepared/lidc_retrospective/test_0085.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p701",
+      "index": 86,
+      "seed": 20460993,
+      "path": "data/prepared/lidc_retrospective/test_0086.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p750",
+      "index": 87,
+      "seed": 20460994,
+      "path": "data/prepared/lidc_retrospective/test_0087.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 88,
+      "seed": 20460995,
+      "path": "data/prepared/lidc_retrospective/test_0088.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p719",
+      "index": 89,
+      "seed": 20460996,
+      "path": "data/prepared/lidc_retrospective/test_0089.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p699",
+      "index": 90,
+      "seed": 20460997,
+      "path": "data/prepared/lidc_retrospective/test_0090.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 91,
+      "seed": 20460998,
+      "path": "data/prepared/lidc_retrospective/test_0091.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p751",
+      "index": 92,
+      "seed": 20460999,
+      "path": "data/prepared/lidc_retrospective/test_0092.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p736",
+      "index": 93,
+      "seed": 20461000,
+      "path": "data/prepared/lidc_retrospective/test_0093.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p695",
+      "index": 94,
+      "seed": 20461001,
+      "path": "data/prepared/lidc_retrospective/test_0094.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p748",
+      "index": 95,
+      "seed": 20461002,
+      "path": "data/prepared/lidc_retrospective/test_0095.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p719",
+      "index": 96,
+      "seed": 20461003,
+      "path": "data/prepared/lidc_retrospective/test_0096.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p713",
+      "index": 97,
+      "seed": 20461004,
+      "path": "data/prepared/lidc_retrospective/test_0097.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p698",
+      "index": 98,
+      "seed": 20461005,
+      "path": "data/prepared/lidc_retrospective/test_0098.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p699",
+      "index": 99,
+      "seed": 20461006,
+      "path": "data/prepared/lidc_retrospective/test_0099.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p711",
+      "index": 100,
+      "seed": 20461007,
+      "path": "data/prepared/lidc_retrospective/test_0100.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p711",
+      "index": 101,
+      "seed": 20461008,
+      "path": "data/prepared/lidc_retrospective/test_0101.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p703",
+      "index": 102,
+      "seed": 20461009,
+      "path": "data/prepared/lidc_retrospective/test_0102.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 103,
+      "seed": 20461010,
+      "path": "data/prepared/lidc_retrospective/test_0103.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p726",
+      "index": 104,
+      "seed": 20461011,
+      "path": "data/prepared/lidc_retrospective/test_0104.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p748",
+      "index": 105,
+      "seed": 20461012,
+      "path": "data/prepared/lidc_retrospective/test_0105.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p723",
+      "index": 106,
+      "seed": 20461013,
+      "path": "data/prepared/lidc_retrospective/test_0106.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p700",
+      "index": 107,
+      "seed": 20461014,
+      "path": "data/prepared/lidc_retrospective/test_0107.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p702",
+      "index": 108,
+      "seed": 20461015,
+      "path": "data/prepared/lidc_retrospective/test_0108.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p727",
+      "index": 109,
+      "seed": 20461016,
+      "path": "data/prepared/lidc_retrospective/test_0109.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p703",
+      "index": 110,
+      "seed": 20461017,
+      "path": "data/prepared/lidc_retrospective/test_0110.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p719",
+      "index": 111,
+      "seed": 20461018,
+      "path": "data/prepared/lidc_retrospective/test_0111.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p737",
+      "index": 112,
+      "seed": 20461019,
+      "path": "data/prepared/lidc_retrospective/test_0112.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 113,
+      "seed": 20461020,
+      "path": "data/prepared/lidc_retrospective/test_0113.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p750",
+      "index": 114,
+      "seed": 20461021,
+      "path": "data/prepared/lidc_retrospective/test_0114.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p705",
+      "index": 115,
+      "seed": 20461022,
+      "path": "data/prepared/lidc_retrospective/test_0115.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p695",
+      "index": 116,
+      "seed": 20461023,
+      "path": "data/prepared/lidc_retrospective/test_0116.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p696",
+      "index": 117,
+      "seed": 20461024,
+      "path": "data/prepared/lidc_retrospective/test_0117.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p727",
+      "index": 118,
+      "seed": 20461025,
+      "path": "data/prepared/lidc_retrospective/test_0118.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p730",
+      "index": 119,
+      "seed": 20461026,
+      "path": "data/prepared/lidc_retrospective/test_0119.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p729",
+      "index": 120,
+      "seed": 20461027,
+      "path": "data/prepared/lidc_retrospective/test_0120.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p729",
+      "index": 121,
+      "seed": 20461028,
+      "path": "data/prepared/lidc_retrospective/test_0121.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p749",
+      "index": 122,
+      "seed": 20461029,
+      "path": "data/prepared/lidc_retrospective/test_0122.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p713",
+      "index": 123,
+      "seed": 20461030,
+      "path": "data/prepared/lidc_retrospective/test_0123.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p724",
+      "index": 124,
+      "seed": 20461031,
+      "path": "data/prepared/lidc_retrospective/test_0124.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p725",
+      "index": 125,
+      "seed": 20461032,
+      "path": "data/prepared/lidc_retrospective/test_0125.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p725",
+      "index": 126,
+      "seed": 20461033,
+      "path": "data/prepared/lidc_retrospective/test_0126.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p723",
+      "index": 127,
+      "seed": 20461034,
+      "path": "data/prepared/lidc_retrospective/test_0127.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p712",
+      "index": 128,
+      "seed": 20461035,
+      "path": "data/prepared/lidc_retrospective/test_0128.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p737",
+      "index": 129,
+      "seed": 20461036,
+      "path": "data/prepared/lidc_retrospective/test_0129.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p739",
+      "index": 130,
+      "seed": 20461037,
+      "path": "data/prepared/lidc_retrospective/test_0130.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p730",
+      "index": 131,
+      "seed": 20461038,
+      "path": "data/prepared/lidc_retrospective/test_0131.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p745",
+      "index": 132,
+      "seed": 20461039,
+      "path": "data/prepared/lidc_retrospective/test_0132.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p715",
+      "index": 133,
+      "seed": 20461040,
+      "path": "data/prepared/lidc_retrospective/test_0133.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p728",
+      "index": 134,
+      "seed": 20461041,
+      "path": "data/prepared/lidc_retrospective/test_0134.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p747",
+      "index": 135,
+      "seed": 20461042,
+      "path": "data/prepared/lidc_retrospective/test_0135.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p719",
+      "index": 136,
+      "seed": 20461043,
+      "path": "data/prepared/lidc_retrospective/test_0136.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p702",
+      "index": 137,
+      "seed": 20461044,
+      "path": "data/prepared/lidc_retrospective/test_0137.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p721",
+      "index": 138,
+      "seed": 20461045,
+      "path": "data/prepared/lidc_retrospective/test_0138.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p696",
+      "index": 139,
+      "seed": 20461046,
+      "path": "data/prepared/lidc_retrospective/test_0139.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p703",
+      "index": 140,
+      "seed": 20461047,
+      "path": "data/prepared/lidc_retrospective/test_0140.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p723",
+      "index": 141,
+      "seed": 20461048,
+      "path": "data/prepared/lidc_retrospective/test_0141.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p715",
+      "index": 142,
+      "seed": 20461049,
+      "path": "data/prepared/lidc_retrospective/test_0142.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p734",
+      "index": 143,
+      "seed": 20461050,
+      "path": "data/prepared/lidc_retrospective/test_0143.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p718",
+      "index": 144,
+      "seed": 20461051,
+      "path": "data/prepared/lidc_retrospective/test_0144.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p697",
+      "index": 145,
+      "seed": 20461052,
+      "path": "data/prepared/lidc_retrospective/test_0145.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p696",
+      "index": 146,
+      "seed": 20461053,
+      "path": "data/prepared/lidc_retrospective/test_0146.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p693",
+      "index": 147,
+      "seed": 20461054,
+      "path": "data/prepared/lidc_retrospective/test_0147.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p714",
+      "index": 148,
+      "seed": 20461055,
+      "path": "data/prepared/lidc_retrospective/test_0148.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p719",
+      "index": 149,
+      "seed": 20461056,
+      "path": "data/prepared/lidc_retrospective/test_0149.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 150,
+      "seed": 20461057,
+      "path": "data/prepared/lidc_retrospective/test_0150.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p745",
+      "index": 151,
+      "seed": 20461058,
+      "path": "data/prepared/lidc_retrospective/test_0151.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p733",
+      "index": 152,
+      "seed": 20461059,
+      "path": "data/prepared/lidc_retrospective/test_0152.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p702",
+      "index": 153,
+      "seed": 20461060,
+      "path": "data/prepared/lidc_retrospective/test_0153.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p695",
+      "index": 154,
+      "seed": 20461061,
+      "path": "data/prepared/lidc_retrospective/test_0154.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p719",
+      "index": 155,
+      "seed": 20461062,
+      "path": "data/prepared/lidc_retrospective/test_0155.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p728",
+      "index": 156,
+      "seed": 20461063,
+      "path": "data/prepared/lidc_retrospective/test_0156.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p701",
+      "index": 157,
+      "seed": 20461064,
+      "path": "data/prepared/lidc_retrospective/test_0157.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p697",
+      "index": 158,
+      "seed": 20461065,
+      "path": "data/prepared/lidc_retrospective/test_0158.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p735",
+      "index": 159,
+      "seed": 20461066,
+      "path": "data/prepared/lidc_retrospective/test_0159.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p699",
+      "index": 160,
+      "seed": 20461067,
+      "path": "data/prepared/lidc_retrospective/test_0160.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p748",
+      "index": 161,
+      "seed": 20461068,
+      "path": "data/prepared/lidc_retrospective/test_0161.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p695",
+      "index": 162,
+      "seed": 20461069,
+      "path": "data/prepared/lidc_retrospective/test_0162.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p750",
+      "index": 163,
+      "seed": 20461070,
+      "path": "data/prepared/lidc_retrospective/test_0163.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p745",
+      "index": 164,
+      "seed": 20461071,
+      "path": "data/prepared/lidc_retrospective/test_0164.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p710",
+      "index": 165,
+      "seed": 20461072,
+      "path": "data/prepared/lidc_retrospective/test_0165.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p710",
+      "index": 166,
+      "seed": 20461073,
+      "path": "data/prepared/lidc_retrospective/test_0166.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p745",
+      "index": 167,
+      "seed": 20461074,
+      "path": "data/prepared/lidc_retrospective/test_0167.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p693",
+      "index": 168,
+      "seed": 20461075,
+      "path": "data/prepared/lidc_retrospective/test_0168.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p734",
+      "index": 169,
+      "seed": 20461076,
+      "path": "data/prepared/lidc_retrospective/test_0169.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p745",
+      "index": 170,
+      "seed": 20461077,
+      "path": "data/prepared/lidc_retrospective/test_0170.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p699",
+      "index": 171,
+      "seed": 20461078,
+      "path": "data/prepared/lidc_retrospective/test_0171.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p709",
+      "index": 172,
+      "seed": 20461079,
+      "path": "data/prepared/lidc_retrospective/test_0172.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p741",
+      "index": 173,
+      "seed": 20461080,
+      "path": "data/prepared/lidc_retrospective/test_0173.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 174,
+      "seed": 20461081,
+      "path": "data/prepared/lidc_retrospective/test_0174.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p720",
+      "index": 175,
+      "seed": 20461082,
+      "path": "data/prepared/lidc_retrospective/test_0175.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p729",
+      "index": 176,
+      "seed": 20461083,
+      "path": "data/prepared/lidc_retrospective/test_0176.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p716",
+      "index": 177,
+      "seed": 20461084,
+      "path": "data/prepared/lidc_retrospective/test_0177.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 178,
+      "seed": 20461085,
+      "path": "data/prepared/lidc_retrospective/test_0178.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 179,
+      "seed": 20461086,
+      "path": "data/prepared/lidc_retrospective/test_0179.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p751",
+      "index": 180,
+      "seed": 20461087,
+      "path": "data/prepared/lidc_retrospective/test_0180.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 181,
+      "seed": 20461088,
+      "path": "data/prepared/lidc_retrospective/test_0181.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p707",
+      "index": 182,
+      "seed": 20461089,
+      "path": "data/prepared/lidc_retrospective/test_0182.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p737",
+      "index": 183,
+      "seed": 20461090,
+      "path": "data/prepared/lidc_retrospective/test_0183.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p710",
+      "index": 184,
+      "seed": 20461091,
+      "path": "data/prepared/lidc_retrospective/test_0184.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p723",
+      "index": 185,
+      "seed": 20461092,
+      "path": "data/prepared/lidc_retrospective/test_0185.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p699",
+      "index": 186,
+      "seed": 20461093,
+      "path": "data/prepared/lidc_retrospective/test_0186.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p743",
+      "index": 187,
+      "seed": 20461094,
+      "path": "data/prepared/lidc_retrospective/test_0187.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p713",
+      "index": 188,
+      "seed": 20461095,
+      "path": "data/prepared/lidc_retrospective/test_0188.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p737",
+      "index": 189,
+      "seed": 20461096,
+      "path": "data/prepared/lidc_retrospective/test_0189.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p728",
+      "index": 190,
+      "seed": 20461097,
+      "path": "data/prepared/lidc_retrospective/test_0190.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p750",
+      "index": 191,
+      "seed": 20461098,
+      "path": "data/prepared/lidc_retrospective/test_0191.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p737",
+      "index": 192,
+      "seed": 20461099,
+      "path": "data/prepared/lidc_retrospective/test_0192.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p697",
+      "index": 193,
+      "seed": 20461100,
+      "path": "data/prepared/lidc_retrospective/test_0193.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p697",
+      "index": 194,
+      "seed": 20461101,
+      "path": "data/prepared/lidc_retrospective/test_0194.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p697",
+      "index": 195,
+      "seed": 20461102,
+      "path": "data/prepared/lidc_retrospective/test_0195.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p694",
+      "index": 196,
+      "seed": 20461103,
+      "path": "data/prepared/lidc_retrospective/test_0196.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p701",
+      "index": 197,
+      "seed": 20461104,
+      "path": "data/prepared/lidc_retrospective/test_0197.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p725",
+      "index": 198,
+      "seed": 20461105,
+      "path": "data/prepared/lidc_retrospective/test_0198.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p725",
+      "index": 199,
+      "seed": 20461106,
+      "path": "data/prepared/lidc_retrospective/test_0199.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p694",
+      "index": 200,
+      "seed": 20461107,
+      "path": "data/prepared/lidc_retrospective/test_0200.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p709",
+      "index": 201,
+      "seed": 20461108,
+      "path": "data/prepared/lidc_retrospective/test_0201.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p737",
+      "index": 202,
+      "seed": 20461109,
+      "path": "data/prepared/lidc_retrospective/test_0202.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p718",
+      "index": 203,
+      "seed": 20461110,
+      "path": "data/prepared/lidc_retrospective/test_0203.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p700",
+      "index": 204,
+      "seed": 20461111,
+      "path": "data/prepared/lidc_retrospective/test_0204.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p714",
+      "index": 205,
+      "seed": 20461112,
+      "path": "data/prepared/lidc_retrospective/test_0205.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p721",
+      "index": 206,
+      "seed": 20461113,
+      "path": "data/prepared/lidc_retrospective/test_0206.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p693",
+      "index": 207,
+      "seed": 20461114,
+      "path": "data/prepared/lidc_retrospective/test_0207.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p738",
+      "index": 208,
+      "seed": 20461115,
+      "path": "data/prepared/lidc_retrospective/test_0208.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p741",
+      "index": 209,
+      "seed": 20461116,
+      "path": "data/prepared/lidc_retrospective/test_0209.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p697",
+      "index": 210,
+      "seed": 20461117,
+      "path": "data/prepared/lidc_retrospective/test_0210.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p702",
+      "index": 211,
+      "seed": 20461118,
+      "path": "data/prepared/lidc_retrospective/test_0211.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p728",
+      "index": 212,
+      "seed": 20461119,
+      "path": "data/prepared/lidc_retrospective/test_0212.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p725",
+      "index": 213,
+      "seed": 20461120,
+      "path": "data/prepared/lidc_retrospective/test_0213.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p746",
+      "index": 214,
+      "seed": 20461121,
+      "path": "data/prepared/lidc_retrospective/test_0214.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p699",
+      "index": 215,
+      "seed": 20461122,
+      "path": "data/prepared/lidc_retrospective/test_0215.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p736",
+      "index": 216,
+      "seed": 20461123,
+      "path": "data/prepared/lidc_retrospective/test_0216.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p737",
+      "index": 217,
+      "seed": 20461124,
+      "path": "data/prepared/lidc_retrospective/test_0217.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p702",
+      "index": 218,
+      "seed": 20461125,
+      "path": "data/prepared/lidc_retrospective/test_0218.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p739",
+      "index": 219,
+      "seed": 20461126,
+      "path": "data/prepared/lidc_retrospective/test_0219.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p744",
+      "index": 220,
+      "seed": 20461127,
+      "path": "data/prepared/lidc_retrospective/test_0220.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p723",
+      "index": 221,
+      "seed": 20461128,
+      "path": "data/prepared/lidc_retrospective/test_0221.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p732",
+      "index": 222,
+      "seed": 20461129,
+      "path": "data/prepared/lidc_retrospective/test_0222.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p718",
+      "index": 223,
+      "seed": 20461130,
+      "path": "data/prepared/lidc_retrospective/test_0223.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 224,
+      "seed": 20461131,
+      "path": "data/prepared/lidc_retrospective/test_0224.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p693",
+      "index": 225,
+      "seed": 20461132,
+      "path": "data/prepared/lidc_retrospective/test_0225.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p720",
+      "index": 226,
+      "seed": 20461133,
+      "path": "data/prepared/lidc_retrospective/test_0226.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p745",
+      "index": 227,
+      "seed": 20461134,
+      "path": "data/prepared/lidc_retrospective/test_0227.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p717",
+      "index": 228,
+      "seed": 20461135,
+      "path": "data/prepared/lidc_retrospective/test_0228.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p699",
+      "index": 229,
+      "seed": 20461136,
+      "path": "data/prepared/lidc_retrospective/test_0229.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p712",
+      "index": 230,
+      "seed": 20461137,
+      "path": "data/prepared/lidc_retrospective/test_0230.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p704",
+      "index": 231,
+      "seed": 20461138,
+      "path": "data/prepared/lidc_retrospective/test_0231.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p697",
+      "index": 232,
+      "seed": 20461139,
+      "path": "data/prepared/lidc_retrospective/test_0232.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p736",
+      "index": 233,
+      "seed": 20461140,
+      "path": "data/prepared/lidc_retrospective/test_0233.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p697",
+      "index": 234,
+      "seed": 20461141,
+      "path": "data/prepared/lidc_retrospective/test_0234.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p751",
+      "index": 235,
+      "seed": 20461142,
+      "path": "data/prepared/lidc_retrospective/test_0235.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p697",
+      "index": 236,
+      "seed": 20461143,
+      "path": "data/prepared/lidc_retrospective/test_0236.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p740",
+      "index": 237,
+      "seed": 20461144,
+      "path": "data/prepared/lidc_retrospective/test_0237.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p740",
+      "index": 238,
+      "seed": 20461145,
+      "path": "data/prepared/lidc_retrospective/test_0238.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p739",
+      "index": 239,
+      "seed": 20461146,
+      "path": "data/prepared/lidc_retrospective/test_0239.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p728",
+      "index": 240,
+      "seed": 20461147,
+      "path": "data/prepared/lidc_retrospective/test_0240.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p695",
+      "index": 241,
+      "seed": 20461148,
+      "path": "data/prepared/lidc_retrospective/test_0241.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p747",
+      "index": 242,
+      "seed": 20461149,
+      "path": "data/prepared/lidc_retrospective/test_0242.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p750",
+      "index": 243,
+      "seed": 20461150,
+      "path": "data/prepared/lidc_retrospective/test_0243.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p715",
+      "index": 244,
+      "seed": 20461151,
+      "path": "data/prepared/lidc_retrospective/test_0244.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p726",
+      "index": 245,
+      "seed": 20461152,
+      "path": "data/prepared/lidc_retrospective/test_0245.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p694",
+      "index": 246,
+      "seed": 20461153,
+      "path": "data/prepared/lidc_retrospective/test_0246.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p728",
+      "index": 247,
+      "seed": 20461154,
+      "path": "data/prepared/lidc_retrospective/test_0247.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p738",
+      "index": 248,
+      "seed": 20461155,
+      "path": "data/prepared/lidc_retrospective/test_0248.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p741",
+      "index": 249,
+      "seed": 20461156,
+      "path": "data/prepared/lidc_retrospective/test_0249.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p711",
+      "index": 250,
+      "seed": 20461157,
+      "path": "data/prepared/lidc_retrospective/test_0250.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p720",
+      "index": 251,
+      "seed": 20461158,
+      "path": "data/prepared/lidc_retrospective/test_0251.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p726",
+      "index": 252,
+      "seed": 20461159,
+      "path": "data/prepared/lidc_retrospective/test_0252.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p718",
+      "index": 253,
+      "seed": 20461160,
+      "path": "data/prepared/lidc_retrospective/test_0253.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p743",
+      "index": 254,
+      "seed": 20461161,
+      "path": "data/prepared/lidc_retrospective/test_0254.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC",
+      "patient": "LoDoPaB-p749",
+      "index": 255,
+      "seed": 20461162,
+      "path": "data/prepared/lidc_retrospective/test_0255.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    }
+  ],
+  "counts": {
+    "LoDoPaB-LIDC": 256
+  },
+  "external_patients": {
+    "L004": 99,
+    "L012": 147
+  },
+  "protocol": "Same 64-view, 512-square, 590/490, 736 detectors, spacing2.1, inclusive angle grid; no extra measurement noise.",
+  "external_scope": "Independent full-dose image cohort; sinograms simulated using the same operator, NOT acquired raw projection validation.",
+  "normalization": "Publisher constants MU_WATER=20, MU_AIR=.02, MU_MAX=81.35858 convert normalized attenuation to HU; HU+1024, inherited >2500-to-zero threshold, divide2500.",
+  "test_selection": "All full-dose image slices of the named series; no image-quality screening, training, or test-time fitting of model parameters.",
+  "independent_patient_count": 57,
+  "grid_mapping": "362x362 references bilinearly resized to 512x512 before unchanged fan-beam projection; no per-image fitting or min-max rescaling.",
+  "subset_rule": "First two HDF5 members, test indices 0..255 in publisher shuffled order, fixed before inference.",
+  "scope": "Independent LIDC-IDRI-derived image source; resimulated under project fan-beam geometry. Not the standard LoDoPaB parallel-beam/noisy-observation benchmark.",
+  "source_download_manifest": "data/downloads/lidc_retrospective/download_manifest.json"
+}

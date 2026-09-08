@@ -1,0 +1,79 @@
+{
+  "method": "BRTD",
+  "status": "candidate frozen before complete-cohort and fresh-patient confirmation evaluation",
+  "frozen_utc": "2026-09-07T16:48:10.036960+00:00",
+  "horizon": 4,
+  "power": 2,
+  "projection_steps": 128,
+  "radius_rms": 0.0033294608126867016,
+  "radius_rule": "median null-residual RMS on the eight original training-patient development inputs; no ground truth in radius computation",
+  "radius_calibration": [
+    {
+      "path": "aapm/train/L096/full_3mm/L096_FD_3_1.CT.0004.0165.2015.12.23.16.35.57.901651.360767416.IMA",
+      "residual_rms": 0.0027852110629059817
+    },
+    {
+      "path": "aapm/train/L109/full_3mm/L109_FD_3_1.CT.0002.0064.2015.12.23.17.55.27.645473.125782676.IMA",
+      "residual_rms": 0.0033636868592568903
+    },
+    {
+      "path": "aapm/train/L143/full_3mm/L143_FD_3_1.CT.0001.0117.2015.12.22.20.18.48.229014.358551659.IMA",
+      "residual_rms": 0.003491242987645966
+    },
+    {
+      "path": "aapm/train/L192/full_3mm/L192_FD_3_1.CT.0001.0120.2015.12.22.20.16.16.652858.358479093.IMA",
+      "residual_rms": 0.0024654883891063748
+    },
+    {
+      "path": "aapm/train/L286/full_3mm/L286_FD_3_1.CT.0002.0105.2015.12.22.18.22.49.651226.358223482.IMA",
+      "residual_rms": 0.0033516471710545543
+    },
+    {
+      "path": "aapm/train/L291/full_3mm/L291_FD_3_1.CT.0005.0172.2015.12.23.17.48.23.868235.127717089.IMA",
+      "residual_rms": 0.003307274454318849
+    },
+    {
+      "path": "aapm/train/L310/full_3mm/L310_FD_3_1.CT.0002.0107.2015.12.22.18.06.56.417912.358120638.IMA",
+      "residual_rms": 0.0024038855291398315
+    },
+    {
+      "path": "aapm/train/L333/full_3mm/L333_FD_3_1.CT.0001.0122.2015.12.22.20.18.05.702762.358512239.IMA",
+      "residual_rms": 0.003538563998957155
+    }
+  ],
+  "ground_truth_used_in_radius": false,
+  "development_cohorts": "8 original training-patient images, 2 TCIA patient-middle images, and 8 predefined LoDoPaB test images were used to compare candidate mechanisms. These are development diagnostics, not independent confirmation.",
+  "confirmation": "data_manifest_lodopab_confirmation.json: 256 images from 58 patients disjoint from all LoDoPaB development images. No method/checkpoint/gain selection using this cohort.",
+  "measurement_generation_changed": false,
+  "trained_neural_weights_changed": false,
+  "strong_controls": [
+    "LEARN-FBP",
+    "LEARN+CGME128",
+    "LEARN+CGME256",
+    "unbounded null residual",
+    "power1 bounded null residual",
+    "fixed half residual",
+    "one-step proposal"
+  ],
+  "code_sha256": {
+    "brtd.py": "297b505e078b289f035620651425a294e6c5b54d9d7a968db69c275280c398b0",
+    "evaluate_brtd.py": "2494a90889ba4e7448a97e2ddc43ea2e0bfc1631fabbbadd183ded13312399e8",
+    "bounded_residual.py": "60a19443cdb662ca029aecf4f4f388fcf9420060951c72e13ef2d20ce7fd297a",
+    "stable_operator.py": "22dbec665ecca769a6342e9553fb488771aff9d2e4228fa906474ed3ee2c48b0",
+    "prbr.py": "11b46cf1e51010f960d19f7452afe2785adb1b2683bc3fa05c6fd98ab46816db",
+    "warm_bridge.py": "fc8b66ae22742358c14edda2ef5fdc8bbb7377506dd80b283bf9dfd56cfb0928",
+    "identifiable_correction.py": "e8fc2f87da00706dc93dc6e9ed715a4523eb5e26a75346818c7371485031d6e3"
+  },
+  "numerical_revision": "v2",
+  "numerics_frozen_utc": "2026-09-07T17:50:52.517065+00:00",
+  "linear_solver_numerics": "Same pixel-impulse coefficients, fixed-order segmented sparse sums and float64 CG arithmetic; float32 output.",
+  "reason": "Repeated identical input exposed accumulation-order variability in vendor sparse products, amplified by the near-singular normal solve. Fixed-order sums remove this variability.",
+  "mathematical_method_changed": false,
+  "radius_horizon_power_and_iteration_budgets_changed": false,
+  "confirmation_outcomes_used_for_parameter_selection": false,
+  "replaces_as_final_evidence": [
+    "brtd_mayo_tcia_v1",
+    "brtd_lodopab_v1",
+    "brtd_confirmation_v1"
+  ]
+}

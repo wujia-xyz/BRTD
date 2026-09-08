@@ -1,0 +1,26 @@
+{
+  "release": "v2.0.0",
+  "files": [
+    {
+      "filename": "residual_prior.pt",
+      "role": "Frozen EMA denoiser, 64000 updates",
+      "bytes": 272962074,
+      "sha256": "7928288324f5c2db6597956c47a3d6f3a7369da59d50b4a2cff6df760b8040c4",
+      "url": "https://github.com/wujia-xyz/BRTD/releases/download/v2.0.0/residual_prior.pt"
+    },
+    {
+      "filename": "high_frequency.pth",
+      "role": "Frozen high-frequency conditioning network",
+      "bytes": 138360940,
+      "sha256": "06cacf5dfe35adbe7d75b6860f592f1a7487458573a40dda50666ac9bf1ff97f",
+      "url": "https://github.com/wujia-xyz/BRTD/releases/download/v2.0.0/high_frequency.pth"
+    },
+    {
+      "filename": "learn_64.pth",
+      "role": "LEARN-FBP initializer, 50 blocks",
+      "bytes": 12146102,
+      "sha256": "f229b30b1c58ed16f12727fbacb2c3d3c065c64d6b4f3c7d7db8a87dcb8ba911",
+      "url": "https://github.com/wujia-xyz/BRTD/releases/download/v2.0.0/learn_64.pth"
+    }
+  ]
+}

@@ -1,0 +1,2581 @@
+{
+  "rows": [
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p685",
+      "index": 0,
+      "seed": 30460907,
+      "path": "data/prepared/lidc_confirmation/validation_0000.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p633",
+      "index": 1,
+      "seed": 30460908,
+      "path": "data/prepared/lidc_confirmation/validation_0001.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p639",
+      "index": 2,
+      "seed": 30460909,
+      "path": "data/prepared/lidc_confirmation/validation_0002.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p644",
+      "index": 3,
+      "seed": 30460910,
+      "path": "data/prepared/lidc_confirmation/validation_0003.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p643",
+      "index": 4,
+      "seed": 30460911,
+      "path": "data/prepared/lidc_confirmation/validation_0004.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p655",
+      "index": 5,
+      "seed": 30460912,
+      "path": "data/prepared/lidc_confirmation/validation_0005.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p682",
+      "index": 6,
+      "seed": 30460913,
+      "path": "data/prepared/lidc_confirmation/validation_0006.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p640",
+      "index": 7,
+      "seed": 30460914,
+      "path": "data/prepared/lidc_confirmation/validation_0007.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p665",
+      "index": 8,
+      "seed": 30460915,
+      "path": "data/prepared/lidc_confirmation/validation_0008.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p637",
+      "index": 9,
+      "seed": 30460916,
+      "path": "data/prepared/lidc_confirmation/validation_0009.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p689",
+      "index": 10,
+      "seed": 30460917,
+      "path": "data/prepared/lidc_confirmation/validation_0010.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p690",
+      "index": 11,
+      "seed": 30460918,
+      "path": "data/prepared/lidc_confirmation/validation_0011.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p691",
+      "index": 12,
+      "seed": 30460919,
+      "path": "data/prepared/lidc_confirmation/validation_0012.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p652",
+      "index": 13,
+      "seed": 30460920,
+      "path": "data/prepared/lidc_confirmation/validation_0013.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p634",
+      "index": 14,
+      "seed": 30460921,
+      "path": "data/prepared/lidc_confirmation/validation_0014.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p633",
+      "index": 15,
+      "seed": 30460922,
+      "path": "data/prepared/lidc_confirmation/validation_0015.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p663",
+      "index": 16,
+      "seed": 30460923,
+      "path": "data/prepared/lidc_confirmation/validation_0016.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p648",
+      "index": 17,
+      "seed": 30460924,
+      "path": "data/prepared/lidc_confirmation/validation_0017.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p669",
+      "index": 18,
+      "seed": 30460925,
+      "path": "data/prepared/lidc_confirmation/validation_0018.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p668",
+      "index": 19,
+      "seed": 30460926,
+      "path": "data/prepared/lidc_confirmation/validation_0019.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p669",
+      "index": 20,
+      "seed": 30460927,
+      "path": "data/prepared/lidc_confirmation/validation_0020.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p675",
+      "index": 21,
+      "seed": 30460928,
+      "path": "data/prepared/lidc_confirmation/validation_0021.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p681",
+      "index": 22,
+      "seed": 30460929,
+      "path": "data/prepared/lidc_confirmation/validation_0022.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p665",
+      "index": 23,
+      "seed": 30460930,
+      "path": "data/prepared/lidc_confirmation/validation_0023.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p653",
+      "index": 24,
+      "seed": 30460931,
+      "path": "data/prepared/lidc_confirmation/validation_0024.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p663",
+      "index": 25,
+      "seed": 30460932,
+      "path": "data/prepared/lidc_confirmation/validation_0025.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p646",
+      "index": 26,
+      "seed": 30460933,
+      "path": "data/prepared/lidc_confirmation/validation_0026.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p646",
+      "index": 27,
+      "seed": 30460934,
+      "path": "data/prepared/lidc_confirmation/validation_0027.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p638",
+      "index": 28,
+      "seed": 30460935,
+      "path": "data/prepared/lidc_confirmation/validation_0028.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p648",
+      "index": 29,
+      "seed": 30460936,
+      "path": "data/prepared/lidc_confirmation/validation_0029.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p660",
+      "index": 30,
+      "seed": 30460937,
+      "path": "data/prepared/lidc_confirmation/validation_0030.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p685",
+      "index": 31,
+      "seed": 30460938,
+      "path": "data/prepared/lidc_confirmation/validation_0031.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p657",
+      "index": 32,
+      "seed": 30460939,
+      "path": "data/prepared/lidc_confirmation/validation_0032.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p655",
+      "index": 33,
+      "seed": 30460940,
+      "path": "data/prepared/lidc_confirmation/validation_0033.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p687",
+      "index": 34,
+      "seed": 30460941,
+      "path": "data/prepared/lidc_confirmation/validation_0034.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p666",
+      "index": 35,
+      "seed": 30460942,
+      "path": "data/prepared/lidc_confirmation/validation_0035.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p683",
+      "index": 36,
+      "seed": 30460943,
+      "path": "data/prepared/lidc_confirmation/validation_0036.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p647",
+      "index": 37,
+      "seed": 30460944,
+      "path": "data/prepared/lidc_confirmation/validation_0037.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p659",
+      "index": 38,
+      "seed": 30460945,
+      "path": "data/prepared/lidc_confirmation/validation_0038.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p641",
+      "index": 39,
+      "seed": 30460946,
+      "path": "data/prepared/lidc_confirmation/validation_0039.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p660",
+      "index": 40,
+      "seed": 30460947,
+      "path": "data/prepared/lidc_confirmation/validation_0040.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p689",
+      "index": 41,
+      "seed": 30460948,
+      "path": "data/prepared/lidc_confirmation/validation_0041.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p644",
+      "index": 42,
+      "seed": 30460949,
+      "path": "data/prepared/lidc_confirmation/validation_0042.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p668",
+      "index": 43,
+      "seed": 30460950,
+      "path": "data/prepared/lidc_confirmation/validation_0043.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p680",
+      "index": 44,
+      "seed": 30460951,
+      "path": "data/prepared/lidc_confirmation/validation_0044.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p648",
+      "index": 45,
+      "seed": 30460952,
+      "path": "data/prepared/lidc_confirmation/validation_0045.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p684",
+      "index": 46,
+      "seed": 30460953,
+      "path": "data/prepared/lidc_confirmation/validation_0046.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p634",
+      "index": 47,
+      "seed": 30460954,
+      "path": "data/prepared/lidc_confirmation/validation_0047.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p645",
+      "index": 48,
+      "seed": 30460955,
+      "path": "data/prepared/lidc_confirmation/validation_0048.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p643",
+      "index": 49,
+      "seed": 30460956,
+      "path": "data/prepared/lidc_confirmation/validation_0049.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p642",
+      "index": 50,
+      "seed": 30460957,
+      "path": "data/prepared/lidc_confirmation/validation_0050.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p670",
+      "index": 51,
+      "seed": 30460958,
+      "path": "data/prepared/lidc_confirmation/validation_0051.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p675",
+      "index": 52,
+      "seed": 30460959,
+      "path": "data/prepared/lidc_confirmation/validation_0052.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p673",
+      "index": 53,
+      "seed": 30460960,
+      "path": "data/prepared/lidc_confirmation/validation_0053.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p654",
+      "index": 54,
+      "seed": 30460961,
+      "path": "data/prepared/lidc_confirmation/validation_0054.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p658",
+      "index": 55,
+      "seed": 30460962,
+      "path": "data/prepared/lidc_confirmation/validation_0055.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p664",
+      "index": 56,
+      "seed": 30460963,
+      "path": "data/prepared/lidc_confirmation/validation_0056.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p643",
+      "index": 57,
+      "seed": 30460964,
+      "path": "data/prepared/lidc_confirmation/validation_0057.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p684",
+      "index": 58,
+      "seed": 30460965,
+      "path": "data/prepared/lidc_confirmation/validation_0058.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p684",
+      "index": 59,
+      "seed": 30460966,
+      "path": "data/prepared/lidc_confirmation/validation_0059.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p691",
+      "index": 60,
+      "seed": 30460967,
+      "path": "data/prepared/lidc_confirmation/validation_0060.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p690",
+      "index": 61,
+      "seed": 30460968,
+      "path": "data/prepared/lidc_confirmation/validation_0061.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p685",
+      "index": 62,
+      "seed": 30460969,
+      "path": "data/prepared/lidc_confirmation/validation_0062.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p641",
+      "index": 63,
+      "seed": 30460970,
+      "path": "data/prepared/lidc_confirmation/validation_0063.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p641",
+      "index": 64,
+      "seed": 30460971,
+      "path": "data/prepared/lidc_confirmation/validation_0064.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p662",
+      "index": 65,
+      "seed": 30460972,
+      "path": "data/prepared/lidc_confirmation/validation_0065.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p685",
+      "index": 66,
+      "seed": 30460973,
+      "path": "data/prepared/lidc_confirmation/validation_0066.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p658",
+      "index": 67,
+      "seed": 30460974,
+      "path": "data/prepared/lidc_confirmation/validation_0067.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p655",
+      "index": 68,
+      "seed": 30460975,
+      "path": "data/prepared/lidc_confirmation/validation_0068.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p669",
+      "index": 69,
+      "seed": 30460976,
+      "path": "data/prepared/lidc_confirmation/validation_0069.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p641",
+      "index": 70,
+      "seed": 30460977,
+      "path": "data/prepared/lidc_confirmation/validation_0070.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p643",
+      "index": 71,
+      "seed": 30460978,
+      "path": "data/prepared/lidc_confirmation/validation_0071.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p690",
+      "index": 72,
+      "seed": 30460979,
+      "path": "data/prepared/lidc_confirmation/validation_0072.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p648",
+      "index": 73,
+      "seed": 30460980,
+      "path": "data/prepared/lidc_confirmation/validation_0073.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p679",
+      "index": 74,
+      "seed": 30460981,
+      "path": "data/prepared/lidc_confirmation/validation_0074.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p675",
+      "index": 75,
+      "seed": 30460982,
+      "path": "data/prepared/lidc_confirmation/validation_0075.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p685",
+      "index": 76,
+      "seed": 30460983,
+      "path": "data/prepared/lidc_confirmation/validation_0076.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p639",
+      "index": 77,
+      "seed": 30460984,
+      "path": "data/prepared/lidc_confirmation/validation_0077.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p686",
+      "index": 78,
+      "seed": 30460985,
+      "path": "data/prepared/lidc_confirmation/validation_0078.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p665",
+      "index": 79,
+      "seed": 30460986,
+      "path": "data/prepared/lidc_confirmation/validation_0079.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p666",
+      "index": 80,
+      "seed": 30460987,
+      "path": "data/prepared/lidc_confirmation/validation_0080.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p644",
+      "index": 81,
+      "seed": 30460988,
+      "path": "data/prepared/lidc_confirmation/validation_0081.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p658",
+      "index": 82,
+      "seed": 30460989,
+      "path": "data/prepared/lidc_confirmation/validation_0082.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p685",
+      "index": 83,
+      "seed": 30460990,
+      "path": "data/prepared/lidc_confirmation/validation_0083.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p668",
+      "index": 84,
+      "seed": 30460991,
+      "path": "data/prepared/lidc_confirmation/validation_0084.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p635",
+      "index": 85,
+      "seed": 30460992,
+      "path": "data/prepared/lidc_confirmation/validation_0085.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p688",
+      "index": 86,
+      "seed": 30460993,
+      "path": "data/prepared/lidc_confirmation/validation_0086.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p690",
+      "index": 87,
+      "seed": 30460994,
+      "path": "data/prepared/lidc_confirmation/validation_0087.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p644",
+      "index": 88,
+      "seed": 30460995,
+      "path": "data/prepared/lidc_confirmation/validation_0088.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p660",
+      "index": 89,
+      "seed": 30460996,
+      "path": "data/prepared/lidc_confirmation/validation_0089.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p652",
+      "index": 90,
+      "seed": 30460997,
+      "path": "data/prepared/lidc_confirmation/validation_0090.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p680",
+      "index": 91,
+      "seed": 30460998,
+      "path": "data/prepared/lidc_confirmation/validation_0091.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p641",
+      "index": 92,
+      "seed": 30460999,
+      "path": "data/prepared/lidc_confirmation/validation_0092.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p639",
+      "index": 93,
+      "seed": 30461000,
+      "path": "data/prepared/lidc_confirmation/validation_0093.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p680",
+      "index": 94,
+      "seed": 30461001,
+      "path": "data/prepared/lidc_confirmation/validation_0094.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p648",
+      "index": 95,
+      "seed": 30461002,
+      "path": "data/prepared/lidc_confirmation/validation_0095.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p645",
+      "index": 96,
+      "seed": 30461003,
+      "path": "data/prepared/lidc_confirmation/validation_0096.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p689",
+      "index": 97,
+      "seed": 30461004,
+      "path": "data/prepared/lidc_confirmation/validation_0097.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p678",
+      "index": 98,
+      "seed": 30461005,
+      "path": "data/prepared/lidc_confirmation/validation_0098.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p685",
+      "index": 99,
+      "seed": 30461006,
+      "path": "data/prepared/lidc_confirmation/validation_0099.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p685",
+      "index": 100,
+      "seed": 30461007,
+      "path": "data/prepared/lidc_confirmation/validation_0100.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p671",
+      "index": 101,
+      "seed": 30461008,
+      "path": "data/prepared/lidc_confirmation/validation_0101.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p670",
+      "index": 102,
+      "seed": 30461009,
+      "path": "data/prepared/lidc_confirmation/validation_0102.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p659",
+      "index": 103,
+      "seed": 30461010,
+      "path": "data/prepared/lidc_confirmation/validation_0103.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p641",
+      "index": 104,
+      "seed": 30461011,
+      "path": "data/prepared/lidc_confirmation/validation_0104.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p654",
+      "index": 105,
+      "seed": 30461012,
+      "path": "data/prepared/lidc_confirmation/validation_0105.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p658",
+      "index": 106,
+      "seed": 30461013,
+      "path": "data/prepared/lidc_confirmation/validation_0106.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p643",
+      "index": 107,
+      "seed": 30461014,
+      "path": "data/prepared/lidc_confirmation/validation_0107.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p681",
+      "index": 108,
+      "seed": 30461015,
+      "path": "data/prepared/lidc_confirmation/validation_0108.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p675",
+      "index": 109,
+      "seed": 30461016,
+      "path": "data/prepared/lidc_confirmation/validation_0109.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p634",
+      "index": 110,
+      "seed": 30461017,
+      "path": "data/prepared/lidc_confirmation/validation_0110.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p665",
+      "index": 111,
+      "seed": 30461018,
+      "path": "data/prepared/lidc_confirmation/validation_0111.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p661",
+      "index": 112,
+      "seed": 30461019,
+      "path": "data/prepared/lidc_confirmation/validation_0112.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p647",
+      "index": 113,
+      "seed": 30461020,
+      "path": "data/prepared/lidc_confirmation/validation_0113.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p682",
+      "index": 114,
+      "seed": 30461021,
+      "path": "data/prepared/lidc_confirmation/validation_0114.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p689",
+      "index": 115,
+      "seed": 30461022,
+      "path": "data/prepared/lidc_confirmation/validation_0115.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p638",
+      "index": 116,
+      "seed": 30461023,
+      "path": "data/prepared/lidc_confirmation/validation_0116.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p669",
+      "index": 117,
+      "seed": 30461024,
+      "path": "data/prepared/lidc_confirmation/validation_0117.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p633",
+      "index": 118,
+      "seed": 30461025,
+      "path": "data/prepared/lidc_confirmation/validation_0118.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p652",
+      "index": 119,
+      "seed": 30461026,
+      "path": "data/prepared/lidc_confirmation/validation_0119.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p648",
+      "index": 120,
+      "seed": 30461027,
+      "path": "data/prepared/lidc_confirmation/validation_0120.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p660",
+      "index": 121,
+      "seed": 30461028,
+      "path": "data/prepared/lidc_confirmation/validation_0121.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p646",
+      "index": 122,
+      "seed": 30461029,
+      "path": "data/prepared/lidc_confirmation/validation_0122.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p635",
+      "index": 123,
+      "seed": 30461030,
+      "path": "data/prepared/lidc_confirmation/validation_0123.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p635",
+      "index": 124,
+      "seed": 30461031,
+      "path": "data/prepared/lidc_confirmation/validation_0124.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p687",
+      "index": 125,
+      "seed": 30461032,
+      "path": "data/prepared/lidc_confirmation/validation_0125.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p687",
+      "index": 126,
+      "seed": 30461033,
+      "path": "data/prepared/lidc_confirmation/validation_0126.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p645",
+      "index": 127,
+      "seed": 30461034,
+      "path": "data/prepared/lidc_confirmation/validation_0127.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p645",
+      "index": 128,
+      "seed": 30461035,
+      "path": "data/prepared/lidc_confirmation/validation_0128.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p689",
+      "index": 129,
+      "seed": 30461036,
+      "path": "data/prepared/lidc_confirmation/validation_0129.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p662",
+      "index": 130,
+      "seed": 30461037,
+      "path": "data/prepared/lidc_confirmation/validation_0130.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p668",
+      "index": 131,
+      "seed": 30461038,
+      "path": "data/prepared/lidc_confirmation/validation_0131.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p662",
+      "index": 132,
+      "seed": 30461039,
+      "path": "data/prepared/lidc_confirmation/validation_0132.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p634",
+      "index": 133,
+      "seed": 30461040,
+      "path": "data/prepared/lidc_confirmation/validation_0133.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p633",
+      "index": 134,
+      "seed": 30461041,
+      "path": "data/prepared/lidc_confirmation/validation_0134.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p682",
+      "index": 135,
+      "seed": 30461042,
+      "path": "data/prepared/lidc_confirmation/validation_0135.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p640",
+      "index": 136,
+      "seed": 30461043,
+      "path": "data/prepared/lidc_confirmation/validation_0136.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p684",
+      "index": 137,
+      "seed": 30461044,
+      "path": "data/prepared/lidc_confirmation/validation_0137.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p667",
+      "index": 138,
+      "seed": 30461045,
+      "path": "data/prepared/lidc_confirmation/validation_0138.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p672",
+      "index": 139,
+      "seed": 30461046,
+      "path": "data/prepared/lidc_confirmation/validation_0139.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p637",
+      "index": 140,
+      "seed": 30461047,
+      "path": "data/prepared/lidc_confirmation/validation_0140.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p665",
+      "index": 141,
+      "seed": 30461048,
+      "path": "data/prepared/lidc_confirmation/validation_0141.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p634",
+      "index": 142,
+      "seed": 30461049,
+      "path": "data/prepared/lidc_confirmation/validation_0142.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p678",
+      "index": 143,
+      "seed": 30461050,
+      "path": "data/prepared/lidc_confirmation/validation_0143.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p661",
+      "index": 144,
+      "seed": 30461051,
+      "path": "data/prepared/lidc_confirmation/validation_0144.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p671",
+      "index": 145,
+      "seed": 30461052,
+      "path": "data/prepared/lidc_confirmation/validation_0145.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p684",
+      "index": 146,
+      "seed": 30461053,
+      "path": "data/prepared/lidc_confirmation/validation_0146.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p688",
+      "index": 147,
+      "seed": 30461054,
+      "path": "data/prepared/lidc_confirmation/validation_0147.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p674",
+      "index": 148,
+      "seed": 30461055,
+      "path": "data/prepared/lidc_confirmation/validation_0148.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p645",
+      "index": 149,
+      "seed": 30461056,
+      "path": "data/prepared/lidc_confirmation/validation_0149.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p647",
+      "index": 150,
+      "seed": 30461057,
+      "path": "data/prepared/lidc_confirmation/validation_0150.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p672",
+      "index": 151,
+      "seed": 30461058,
+      "path": "data/prepared/lidc_confirmation/validation_0151.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p645",
+      "index": 152,
+      "seed": 30461059,
+      "path": "data/prepared/lidc_confirmation/validation_0152.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p643",
+      "index": 153,
+      "seed": 30461060,
+      "path": "data/prepared/lidc_confirmation/validation_0153.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p632",
+      "index": 154,
+      "seed": 30461061,
+      "path": "data/prepared/lidc_confirmation/validation_0154.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p682",
+      "index": 155,
+      "seed": 30461062,
+      "path": "data/prepared/lidc_confirmation/validation_0155.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p647",
+      "index": 156,
+      "seed": 30461063,
+      "path": "data/prepared/lidc_confirmation/validation_0156.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p678",
+      "index": 157,
+      "seed": 30461064,
+      "path": "data/prepared/lidc_confirmation/validation_0157.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p644",
+      "index": 158,
+      "seed": 30461065,
+      "path": "data/prepared/lidc_confirmation/validation_0158.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p681",
+      "index": 159,
+      "seed": 30461066,
+      "path": "data/prepared/lidc_confirmation/validation_0159.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p687",
+      "index": 160,
+      "seed": 30461067,
+      "path": "data/prepared/lidc_confirmation/validation_0160.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p678",
+      "index": 161,
+      "seed": 30461068,
+      "path": "data/prepared/lidc_confirmation/validation_0161.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p645",
+      "index": 162,
+      "seed": 30461069,
+      "path": "data/prepared/lidc_confirmation/validation_0162.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p675",
+      "index": 163,
+      "seed": 30461070,
+      "path": "data/prepared/lidc_confirmation/validation_0163.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p676",
+      "index": 164,
+      "seed": 30461071,
+      "path": "data/prepared/lidc_confirmation/validation_0164.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p635",
+      "index": 165,
+      "seed": 30461072,
+      "path": "data/prepared/lidc_confirmation/validation_0165.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p682",
+      "index": 166,
+      "seed": 30461073,
+      "path": "data/prepared/lidc_confirmation/validation_0166.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p670",
+      "index": 167,
+      "seed": 30461074,
+      "path": "data/prepared/lidc_confirmation/validation_0167.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p644",
+      "index": 168,
+      "seed": 30461075,
+      "path": "data/prepared/lidc_confirmation/validation_0168.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p679",
+      "index": 169,
+      "seed": 30461076,
+      "path": "data/prepared/lidc_confirmation/validation_0169.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p675",
+      "index": 170,
+      "seed": 30461077,
+      "path": "data/prepared/lidc_confirmation/validation_0170.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p641",
+      "index": 171,
+      "seed": 30461078,
+      "path": "data/prepared/lidc_confirmation/validation_0171.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p670",
+      "index": 172,
+      "seed": 30461079,
+      "path": "data/prepared/lidc_confirmation/validation_0172.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p682",
+      "index": 173,
+      "seed": 30461080,
+      "path": "data/prepared/lidc_confirmation/validation_0173.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p683",
+      "index": 174,
+      "seed": 30461081,
+      "path": "data/prepared/lidc_confirmation/validation_0174.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p634",
+      "index": 175,
+      "seed": 30461082,
+      "path": "data/prepared/lidc_confirmation/validation_0175.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p633",
+      "index": 176,
+      "seed": 30461083,
+      "path": "data/prepared/lidc_confirmation/validation_0176.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p678",
+      "index": 177,
+      "seed": 30461084,
+      "path": "data/prepared/lidc_confirmation/validation_0177.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p672",
+      "index": 178,
+      "seed": 30461085,
+      "path": "data/prepared/lidc_confirmation/validation_0178.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p643",
+      "index": 179,
+      "seed": 30461086,
+      "path": "data/prepared/lidc_confirmation/validation_0179.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p658",
+      "index": 180,
+      "seed": 30461087,
+      "path": "data/prepared/lidc_confirmation/validation_0180.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p642",
+      "index": 181,
+      "seed": 30461088,
+      "path": "data/prepared/lidc_confirmation/validation_0181.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p667",
+      "index": 182,
+      "seed": 30461089,
+      "path": "data/prepared/lidc_confirmation/validation_0182.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p655",
+      "index": 183,
+      "seed": 30461090,
+      "path": "data/prepared/lidc_confirmation/validation_0183.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p656",
+      "index": 184,
+      "seed": 30461091,
+      "path": "data/prepared/lidc_confirmation/validation_0184.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p655",
+      "index": 185,
+      "seed": 30461092,
+      "path": "data/prepared/lidc_confirmation/validation_0185.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p649",
+      "index": 186,
+      "seed": 30461093,
+      "path": "data/prepared/lidc_confirmation/validation_0186.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p650",
+      "index": 187,
+      "seed": 30461094,
+      "path": "data/prepared/lidc_confirmation/validation_0187.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p689",
+      "index": 188,
+      "seed": 30461095,
+      "path": "data/prepared/lidc_confirmation/validation_0188.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p690",
+      "index": 189,
+      "seed": 30461096,
+      "path": "data/prepared/lidc_confirmation/validation_0189.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p662",
+      "index": 190,
+      "seed": 30461097,
+      "path": "data/prepared/lidc_confirmation/validation_0190.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p642",
+      "index": 191,
+      "seed": 30461098,
+      "path": "data/prepared/lidc_confirmation/validation_0191.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p675",
+      "index": 192,
+      "seed": 30461099,
+      "path": "data/prepared/lidc_confirmation/validation_0192.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p649",
+      "index": 193,
+      "seed": 30461100,
+      "path": "data/prepared/lidc_confirmation/validation_0193.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p634",
+      "index": 194,
+      "seed": 30461101,
+      "path": "data/prepared/lidc_confirmation/validation_0194.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p691",
+      "index": 195,
+      "seed": 30461102,
+      "path": "data/prepared/lidc_confirmation/validation_0195.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p663",
+      "index": 196,
+      "seed": 30461103,
+      "path": "data/prepared/lidc_confirmation/validation_0196.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p645",
+      "index": 197,
+      "seed": 30461104,
+      "path": "data/prepared/lidc_confirmation/validation_0197.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p641",
+      "index": 198,
+      "seed": 30461105,
+      "path": "data/prepared/lidc_confirmation/validation_0198.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p648",
+      "index": 199,
+      "seed": 30461106,
+      "path": "data/prepared/lidc_confirmation/validation_0199.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p687",
+      "index": 200,
+      "seed": 30461107,
+      "path": "data/prepared/lidc_confirmation/validation_0200.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p689",
+      "index": 201,
+      "seed": 30461108,
+      "path": "data/prepared/lidc_confirmation/validation_0201.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p653",
+      "index": 202,
+      "seed": 30461109,
+      "path": "data/prepared/lidc_confirmation/validation_0202.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p673",
+      "index": 203,
+      "seed": 30461110,
+      "path": "data/prepared/lidc_confirmation/validation_0203.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p665",
+      "index": 204,
+      "seed": 30461111,
+      "path": "data/prepared/lidc_confirmation/validation_0204.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p665",
+      "index": 205,
+      "seed": 30461112,
+      "path": "data/prepared/lidc_confirmation/validation_0205.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p684",
+      "index": 206,
+      "seed": 30461113,
+      "path": "data/prepared/lidc_confirmation/validation_0206.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p682",
+      "index": 207,
+      "seed": 30461114,
+      "path": "data/prepared/lidc_confirmation/validation_0207.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p649",
+      "index": 208,
+      "seed": 30461115,
+      "path": "data/prepared/lidc_confirmation/validation_0208.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p682",
+      "index": 209,
+      "seed": 30461116,
+      "path": "data/prepared/lidc_confirmation/validation_0209.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p651",
+      "index": 210,
+      "seed": 30461117,
+      "path": "data/prepared/lidc_confirmation/validation_0210.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p653",
+      "index": 211,
+      "seed": 30461118,
+      "path": "data/prepared/lidc_confirmation/validation_0211.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p643",
+      "index": 212,
+      "seed": 30461119,
+      "path": "data/prepared/lidc_confirmation/validation_0212.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p680",
+      "index": 213,
+      "seed": 30461120,
+      "path": "data/prepared/lidc_confirmation/validation_0213.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p682",
+      "index": 214,
+      "seed": 30461121,
+      "path": "data/prepared/lidc_confirmation/validation_0214.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p652",
+      "index": 215,
+      "seed": 30461122,
+      "path": "data/prepared/lidc_confirmation/validation_0215.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p658",
+      "index": 216,
+      "seed": 30461123,
+      "path": "data/prepared/lidc_confirmation/validation_0216.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p669",
+      "index": 217,
+      "seed": 30461124,
+      "path": "data/prepared/lidc_confirmation/validation_0217.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p655",
+      "index": 218,
+      "seed": 30461125,
+      "path": "data/prepared/lidc_confirmation/validation_0218.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p661",
+      "index": 219,
+      "seed": 30461126,
+      "path": "data/prepared/lidc_confirmation/validation_0219.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p674",
+      "index": 220,
+      "seed": 30461127,
+      "path": "data/prepared/lidc_confirmation/validation_0220.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p682",
+      "index": 221,
+      "seed": 30461128,
+      "path": "data/prepared/lidc_confirmation/validation_0221.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p681",
+      "index": 222,
+      "seed": 30461129,
+      "path": "data/prepared/lidc_confirmation/validation_0222.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p691",
+      "index": 223,
+      "seed": 30461130,
+      "path": "data/prepared/lidc_confirmation/validation_0223.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p655",
+      "index": 224,
+      "seed": 30461131,
+      "path": "data/prepared/lidc_confirmation/validation_0224.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p681",
+      "index": 225,
+      "seed": 30461132,
+      "path": "data/prepared/lidc_confirmation/validation_0225.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p655",
+      "index": 226,
+      "seed": 30461133,
+      "path": "data/prepared/lidc_confirmation/validation_0226.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p671",
+      "index": 227,
+      "seed": 30461134,
+      "path": "data/prepared/lidc_confirmation/validation_0227.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p652",
+      "index": 228,
+      "seed": 30461135,
+      "path": "data/prepared/lidc_confirmation/validation_0228.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p675",
+      "index": 229,
+      "seed": 30461136,
+      "path": "data/prepared/lidc_confirmation/validation_0229.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p657",
+      "index": 230,
+      "seed": 30461137,
+      "path": "data/prepared/lidc_confirmation/validation_0230.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p674",
+      "index": 231,
+      "seed": 30461138,
+      "path": "data/prepared/lidc_confirmation/validation_0231.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p642",
+      "index": 232,
+      "seed": 30461139,
+      "path": "data/prepared/lidc_confirmation/validation_0232.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p634",
+      "index": 233,
+      "seed": 30461140,
+      "path": "data/prepared/lidc_confirmation/validation_0233.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p643",
+      "index": 234,
+      "seed": 30461141,
+      "path": "data/prepared/lidc_confirmation/validation_0234.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p643",
+      "index": 235,
+      "seed": 30461142,
+      "path": "data/prepared/lidc_confirmation/validation_0235.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p691",
+      "index": 236,
+      "seed": 30461143,
+      "path": "data/prepared/lidc_confirmation/validation_0236.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p645",
+      "index": 237,
+      "seed": 30461144,
+      "path": "data/prepared/lidc_confirmation/validation_0237.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p652",
+      "index": 238,
+      "seed": 30461145,
+      "path": "data/prepared/lidc_confirmation/validation_0238.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p637",
+      "index": 239,
+      "seed": 30461146,
+      "path": "data/prepared/lidc_confirmation/validation_0239.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p678",
+      "index": 240,
+      "seed": 30461147,
+      "path": "data/prepared/lidc_confirmation/validation_0240.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p687",
+      "index": 241,
+      "seed": 30461148,
+      "path": "data/prepared/lidc_confirmation/validation_0241.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p681",
+      "index": 242,
+      "seed": 30461149,
+      "path": "data/prepared/lidc_confirmation/validation_0242.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p641",
+      "index": 243,
+      "seed": 30461150,
+      "path": "data/prepared/lidc_confirmation/validation_0243.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p634",
+      "index": 244,
+      "seed": 30461151,
+      "path": "data/prepared/lidc_confirmation/validation_0244.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p666",
+      "index": 245,
+      "seed": 30461152,
+      "path": "data/prepared/lidc_confirmation/validation_0245.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p678",
+      "index": 246,
+      "seed": 30461153,
+      "path": "data/prepared/lidc_confirmation/validation_0246.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p671",
+      "index": 247,
+      "seed": 30461154,
+      "path": "data/prepared/lidc_confirmation/validation_0247.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p646",
+      "index": 248,
+      "seed": 30461155,
+      "path": "data/prepared/lidc_confirmation/validation_0248.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p684",
+      "index": 249,
+      "seed": 30461156,
+      "path": "data/prepared/lidc_confirmation/validation_0249.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p653",
+      "index": 250,
+      "seed": 30461157,
+      "path": "data/prepared/lidc_confirmation/validation_0250.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p689",
+      "index": 251,
+      "seed": 30461158,
+      "path": "data/prepared/lidc_confirmation/validation_0251.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p648",
+      "index": 252,
+      "seed": 30461159,
+      "path": "data/prepared/lidc_confirmation/validation_0252.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p651",
+      "index": 253,
+      "seed": 30461160,
+      "path": "data/prepared/lidc_confirmation/validation_0253.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p640",
+      "index": 254,
+      "seed": 30461161,
+      "path": "data/prepared/lidc_confirmation/validation_0254.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    },
+    {
+      "dataset": "LoDoPaB-LIDC-confirm",
+      "patient": "LoDoPaB-p666",
+      "index": 255,
+      "seed": 30461162,
+      "path": "data/prepared/lidc_confirmation/validation_0255.npy",
+      "thickness": "",
+      "manufacturer": "not supplied in reference subset",
+      "kernel": "LoDoPaB reference preprocessing"
+    }
+  ],
+  "counts": {
+    "LoDoPaB-LIDC-confirm": 256
+  },
+  "external_patients": {
+    "L004": 99,
+    "L012": 147
+  },
+  "protocol": "Same 64-view, 512-square, 590/490, 736 detectors, spacing2.1, inclusive angle grid; no extra measurement noise.",
+  "external_scope": "Independent full-dose image cohort; sinograms simulated using the same operator, NOT acquired raw projection validation.",
+  "normalization": "Publisher constants MU_WATER=20, MU_AIR=.02, MU_MAX=81.35858 convert normalized attenuation to HU; HU+1024, inherited >2500-to-zero threshold, divide2500.",
+  "test_selection": "All full-dose image slices of the named series; no image-quality screening, training, or test-time fitting of model parameters.",
+  "independent_patient_count": 58,
+  "grid_mapping": "362x362 references bilinearly resized to 512x512 before unchanged fan-beam projection; no per-image fitting or min-max rescaling.",
+  "subset_rule": "First two HDF5 members, validation indices 0..255 in publisher shuffled order, fixed before inference.",
+  "scope": "Independent LIDC-IDRI-derived image source; resimulated under project fan-beam geometry. Not the standard LoDoPaB parallel-beam/noisy-observation benchmark.",
+  "source_download_manifest": "data/downloads/lidc_confirmation/download_manifest.json",
+  "confirmation_contract": "Patient-disjoint publisher validation partition reserved for prospective confirmation after development on original cohorts. No use for checkpoint, method, horizon or coefficient selection."
+}

@@ -1,0 +1,13 @@
+# Install the CUDA PyTorch / TorchRadon environment first (environment.yml).
+numpy==2.4.3
+scipy==1.17.1
+scikit-image==0.26.0
+pydicom==3.0.2
+matplotlib==3.10.9
+einops==0.8.2
+denoising-diffusion-pytorch==2.2.6
+torchinfo==1.8.0
+torchviz==0.0.3
+tensorboard==2.20.0
+requests==2.33.1
+h5py==3.16.0

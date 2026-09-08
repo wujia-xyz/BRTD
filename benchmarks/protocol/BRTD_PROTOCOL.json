@@ -1,0 +1,66 @@
+{
+  "method": "BRTD",
+  "status": "candidate frozen before complete-cohort and fresh-patient confirmation evaluation",
+  "frozen_utc": "2026-09-07T16:48:10.036960+00:00",
+  "horizon": 4,
+  "power": 2,
+  "projection_steps": 128,
+  "radius_rms": 0.0033294608126867016,
+  "radius_rule": "median null-residual RMS on the eight original training-patient development inputs; no ground truth in radius computation",
+  "radius_calibration": [
+    {
+      "path": "aapm/train/L096/full_3mm/L096_FD_3_1.CT.0004.0165.2015.12.23.16.35.57.901651.360767416.IMA",
+      "residual_rms": 0.0027852110629059817
+    },
+    {
+      "path": "aapm/train/L109/full_3mm/L109_FD_3_1.CT.0002.0064.2015.12.23.17.55.27.645473.125782676.IMA",
+      "residual_rms": 0.0033636868592568903
+    },
+    {
+      "path": "aapm/train/L143/full_3mm/L143_FD_3_1.CT.0001.0117.2015.12.22.20.18.48.229014.358551659.IMA",
+      "residual_rms": 0.003491242987645966
+    },
+    {
+      "path": "aapm/train/L192/full_3mm/L192_FD_3_1.CT.0001.0120.2015.12.22.20.16.16.652858.358479093.IMA",
+      "residual_rms": 0.0024654883891063748
+    },
+    {
+      "path": "aapm/train/L286/full_3mm/L286_FD_3_1.CT.0002.0105.2015.12.22.18.22.49.651226.358223482.IMA",
+      "residual_rms": 0.0033516471710545543
+    },
+    {
+      "path": "aapm/train/L291/full_3mm/L291_FD_3_1.CT.0005.0172.2015.12.23.17.48.23.868235.127717089.IMA",
+      "residual_rms": 0.003307274454318849
+    },
+    {
+      "path": "aapm/train/L310/full_3mm/L310_FD_3_1.CT.0002.0107.2015.12.22.18.06.56.417912.358120638.IMA",
+      "residual_rms": 0.0024038855291398315
+    },
+    {
+      "path": "aapm/train/L333/full_3mm/L333_FD_3_1.CT.0001.0122.2015.12.22.20.18.05.702762.358512239.IMA",
+      "residual_rms": 0.003538563998957155
+    }
+  ],
+  "ground_truth_used_in_radius": false,
+  "development_cohorts": "8 original training-patient images, 2 TCIA patient-middle images, and 8 predefined LoDoPaB test images were used to compare candidate mechanisms. These are development diagnostics, not independent confirmation.",
+  "confirmation": "data_manifest_lodopab_confirmation.json: 256 images from 58 patients disjoint from all LoDoPaB development images. No method/checkpoint/gain selection using this cohort.",
+  "measurement_generation_changed": false,
+  "trained_neural_weights_changed": false,
+  "strong_controls": [
+    "LEARN-FBP",
+    "LEARN+CGME128",
+    "LEARN+CGME256",
+    "unbounded null residual",
+    "power1 bounded null residual",
+    "fixed half residual",
+    "one-step proposal"
+  ],
+  "code_sha256": {
+    "brtd.py": "56039efb9532586b5ad6d9c6a1da8cf96a8cb746296472da1ce9216883c5d542",
+    "evaluate_brtd.py": "0187319a7c32087b228b8970275b9b50a5f00ffd9c0ec6e3432b47c0c05e14ad",
+    "bounded_residual.py": "60a19443cdb662ca029aecf4f4f388fcf9420060951c72e13ef2d20ce7fd297a",
+    "prbr.py": "b0f53f2c6af972b7f73d86ab83d9d3f95031a52642c31d017ec6209f80d8c694",
+    "warm_bridge.py": "fc8b66ae22742358c14edda2ef5fdc8bbb7377506dd80b283bf9dfd56cfb0928",
+    "identifiable_correction.py": "6dcea3564a01bcdf08e7b078db24d4e3dffbdf1d02becd9a1a8341555b9a0a2b"
+  }
+}
