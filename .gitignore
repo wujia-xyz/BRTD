@@ -13,9 +13,11 @@
 !/docs/
 /docs/*
 !/docs/REPRODUCIBILITY.md
+!/docs/MEASURED.md
 !/resources/
 /resources/*
 !/resources/checkpoint_manifest.json
+!/resources/measurement_manifest.json
 !/resources/runtime/
 /resources/runtime/fdps_scheme_b/data.py
 !/resources/architectures/

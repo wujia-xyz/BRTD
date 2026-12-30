@@ -1,4 +1,4 @@
-"""Bounded Residual Transport Diffusion for the frozen 64-view CT protocol."""
+"""Bounded Residual Transport Diffusion for 64-view CT reconstruction."""
 from . import paths
 
 __all__ = ['BRTD', 'BRTDConfig']

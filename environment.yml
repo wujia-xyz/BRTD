@@ -7,6 +7,9 @@ dependencies:
   - torchvision=0.26
   - carterbox-torch-radon=3.0.0=py313hf941d02_9
   - cuda-version=12.9
+  - cuda-cudart-dev=12.9
+  - cuda-nvcc-tools=12.9
+  - triton=3.6.0
   - pip
   - pip:
       - -r requirements.txt

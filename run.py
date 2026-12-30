@@ -8,6 +8,7 @@ import sys
 ROOT = Path(__file__).resolve().parent
 COMMANDS = {
     'reconstruct': 'reconstruct',
+    'measured': 'measured',
     'evaluate': 'evaluate',
     'compare-networks': 'compare_networks',
     'compare-resshift': 'compare_resshift',

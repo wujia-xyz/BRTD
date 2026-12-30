@@ -1,0 +1,19 @@
+{
+  "release": "v2.1.0",
+  "files": [
+    {
+      "filename": "brtd_64.pt",
+      "role": "64-view initializer, four-step predictor, transition coefficients, local and spatial networks",
+      "bytes": 112318745,
+      "sha256": "33d4e1a3b9dfb221fe6e26f75b25c50a6b22232b2ed87bfc06f2fe77edd8e88a",
+      "url": "https://github.com/wujia-xyz/BRTD/releases/download/v2.1.0/brtd_64.pt"
+    },
+    {
+      "filename": "high_frequency.pth",
+      "role": "Frozen high-frequency conditioning network",
+      "bytes": 138360940,
+      "sha256": "06cacf5dfe35adbe7d75b6860f592f1a7487458573a40dda50666ac9bf1ff97f",
+      "url": "https://github.com/wujia-xyz/BRTD/releases/download/v2.0.0/high_frequency.pth"
+    }
+  ]
+}

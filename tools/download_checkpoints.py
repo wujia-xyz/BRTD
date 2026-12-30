@@ -22,8 +22,11 @@ def main():
     parser.add_argument('--output-dir', type=Path,
                         default=Path(os.environ.get('BRTD_CHECKPOINTS', ROOT / 'resources/checkpoints')))
     parser.add_argument('--check-only', action='store_true')
+    parser.add_argument('--measured', action='store_true',
+                        help='Retrieve the 64-view measured-data model and shared conditioner.')
     args = parser.parse_args()
-    manifest = json.loads((ROOT / 'resources/checkpoint_manifest.json').read_text())
+    filename = 'measurement_manifest.json' if args.measured else 'checkpoint_manifest.json'
+    manifest = json.loads((ROOT / 'resources' / filename).read_text(encoding='utf-8'))
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for entry in manifest['files']:
         target = args.output_dir / entry['filename']
